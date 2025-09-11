@@ -1,7 +1,7 @@
 [project]
 name = "scoliosis-detection"
 version = "0.1.0"
-description = "Add your description here"
+description = "Detects Scoliosis and Generate report of patients"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
