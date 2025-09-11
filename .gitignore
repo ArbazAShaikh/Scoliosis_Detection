@@ -21,6 +21,9 @@ Thumbs.db
 output/temp/*
 config/users.json
 
+# Data folder (contains large datasets and potentially sensitive data)
+data/
+
 # Database files (uncomment if you don't want to track them)
 # *.db
 # *.sqlite
