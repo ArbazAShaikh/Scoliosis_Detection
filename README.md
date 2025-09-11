@@ -56,7 +56,15 @@ cd scoliosis-detection
 pip install -r requirements.txt
 ```
 
-3. **Run the application:**
+3. **Set up data directory (optional):**
+```bash
+mkdir data
+mkdir data/training data/testing
+mkdir data/training/normal data/training/scoliosis
+mkdir data/testing/normal data/testing/scoliosis
+```
+
+4. **Run the application:**
 ```bash
 python main.py
 ```
@@ -65,6 +73,8 @@ The application will automatically:
 - Initialize the database on first run
 - Open the login screen
 - Create necessary directories and configuration files
+
+> **📝 Note:** The `data/` folder is not included in the repository due to size constraints and privacy considerations. You'll need to provide your own medical imaging datasets for training and testing the scoliosis detection models.
 
 ### 🔑 Default Login Credentials
 
