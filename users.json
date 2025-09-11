@@ -1,0 +1,12 @@
+{
+    "admin": {
+        "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+        "name": "Administrator",
+        "role": "admin"
+    },
+    "arbaz786": {
+        "password": "28ba3138a55ad33928b190530d28b531c3f53c3105e3dc2d44abecb450aa3173",
+        "name": "Arbaz Shaikh",
+        "role": "user"
+    }
+}

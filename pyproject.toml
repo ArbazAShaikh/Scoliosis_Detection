@@ -1,0 +1,15 @@
+[project]
+name = "scoliosis-detection"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=2.0.2",
+    "opencv-python",
+    "pillow",
+    "sqlite3",
+    "tkinter",
+    "tkvideo",
+]
+
